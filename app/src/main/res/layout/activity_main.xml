@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" QuizMaster"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A1A"
+        android:gravity="center"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Choose a category to start"
+        android:textSize="15sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnHistory"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="🏛️  History"
+        android:textSize="16sp"
+        android:backgroundTint="#378ADD"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnScience"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="🔬  Science"
+        android:textSize="16sp"
+        android:backgroundTint="#639922"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnSports"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="⚽  Sports"
+        android:textSize="16sp"
+        android:backgroundTint="#BA7517"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnMusic"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="🎵  Music"
+        android:textSize="16sp"
+        android:backgroundTint="#993556"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnLeaderboard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🏆 Leaderboard"
+        android:textSize="15sp"
+        android:backgroundTint="#444441"/>
+
+</LinearLayout>
